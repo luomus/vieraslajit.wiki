@@ -1,3 +1,9 @@
+Before marking an item tested one should
+1. Test using desktop and mobile
+2. Test all languages
+3. Test as logged in user and not-logged in user (where appropriate)
+
+
 - [ ] Navbar
   - [ ] Login
     - [ ] Press login button, log in, and see your name in navbar
