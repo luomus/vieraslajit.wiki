@@ -41,3 +41,21 @@ Before marking an item tested one should
     - [ ] Test sorting the list by clicking column titles
     - [ ] Check that "Establishment" column shows values (example: "Established") instead of keys (example: "MX.invasiveEstablished")
     - [ ] Apply filters "National list" and "Plants" and press "Export" and compare the downloaded Excel file to list results
+- [ ] Observation map
+  - [ ] Test all filters
+  - [ ] Leave some of the filters on and press "List" and check the list modal
+  - [ ] Click a circle on the map and check the observation modal and open the observation to viewer modal
+- [ ] Report observation
+  - [ ] Search "supi" and click report and check that Luke mammal invasive alien species form opens
+  - [ ] Search "pihkakoro" and click report and check that Ruokavirasto report form opens
+  - [ ] Observation form
+    - [ ] Search "jättipalsami" and click report and check that the observation form opens
+    - [ ] Add image, geometry and fill some other fields
+    - [ ] Submit the form
+  - [ ] Latest submissions
+    - [ ] Check that the document is listed in latest submissions and test editing the document
+    - [ ] Test viewing own observations on map (link on top right)
+- [ ] Report control
+  - [ ] Check link to laji.fi invasive species control form
+- [ ] Info pages
+  - [ ] Click "Frequently asked" and browse some info pages
