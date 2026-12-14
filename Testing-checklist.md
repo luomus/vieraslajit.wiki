@@ -10,40 +10,40 @@ Before marking an item tested one should
     - [ ] Go to vieraslajit-dev.laji.fi/ilmoita and check that your Vieraslajit observations are shown (if any)
     - [ ] Press logout button and check that your Vieraslajit observations are hidden
   - [ ] Language
-    - [ ] Click FI / SV / EN and check that the page content is translated accordingly
+    - [ ] Click FI / SV and check that the page content is translated accordingly
   - [ ] Finland & EU lists
-    - [ ] Press "Invasive alien species in Finland" button and check that it links to taxon search with "National list" filter prefilled
-    - [ ] Press "Invasive alien species in EU" button and check that it links to taxon search with "EU list" filter prefilled
+    - [ ] Press "Kansallinen vieraslajiluettelo" button and check that it links to taxon search with "Kansallinen vieraslajiluettelo" filter prefilled
+    - [ ] Press "EU:n vieraslajiluettelo" button and check that it links to taxon search with "EU:n vieraslajiluettelo" filter prefilled
   - [ ] Autocomplete search
-    - [ ] Type query (example: "jätti") and see a list of results ("jättipalsami", "jättipoimu", "jättituija"..)
+    - [ ] Type query (example: "jätti") and see a list of results ("jättipalsami", "jättipoimulehti", "jättituija"..)
     - [ ] See details of the first result including taxon group icon (example: leaf), vernacular name, scientific name and observation count
     - [ ] Clicking vernacular name or scientific name links to taxon page
     - [ ] Clicking observation count links to observation map and prefills the taxon name to filters
 - [ ] Home
-  - [ ] Check that "Report observation" links to report observation page
+  - [ ] Check that "Ilmoita havainto" links to report observation page
   - [ ] Check that latest news are shown and clicking a news title opens it
-  - [ ] Check that "Keep an eye on" taxa and their images are shown and that clicking opens their taxon page
+  - [ ] Check that "Silmä tarkkana" taxa and their images are shown and that clicking opens their taxon page
 - [ ] Taxon search
-  - [ ] "Invasive alien species" tab opens taxon search
+  - [ ] "Vieraslajit" tab opens taxon search
   - [ ] Filters
     - [ ] Test each filter separately and check that they give results and that they reduce the number of results
-    - [ ] Select "National list" and check result count and also select "EU list" and see the number of results increase (union)
-    - [ ] Select "National list" first and then select "Plants" and see the number of results decrease (intersection)
-    - [ ] Select "Plants" first and then select "Mammals and birds" and see the number of results increase (union)
+    - [ ] Select "Kansallinen vieraslajiluettelo" and check result count and also select "EU:n vieraslajiluettelo" and see the number of results increase (union)
+    - [ ] Select "Kansallinen vieraslajiluettelo" first and then select "Kasvit" and see the number of results decrease (intersection)
+    - [ ] Select "Kasvit" first and then select "Nisäkkäät ja linnut" and see the number of results increase (union)
   - [ ] Sorting
-    - [ ] Test each sort order and see that "English name" and "Scientific name" orders names starting with "A" or empty first
+    - [ ] Test each sort order and see that "Suomenkielinen nimi" and "Tieteellinen nimi" orders names starting with "A" or empty first
   - [ ] Results
     - [ ] Check that number of results is shown
     - [ ] Check that results have an image (or vieraslajit-logo), vernacular name and scientific name
-    - [ ] Select "National list" filter and check that results also show the name of the list under name
+    - [ ] Select "Kansallinen vieraslajiluettelo" filter and check that results also show the name of the list under name
   - [ ] List
     - [ ] Press "List" and check that table shows results
     - [ ] Test sorting the list by clicking column titles
-    - [ ] Check that "Establishment" column shows values (example: "Established") instead of keys (example: "MX.invasiveEstablished")
-    - [ ] Apply filters "National list" and "Plants" and press "Export" and compare the downloaded Excel file to list results
+    - [ ] Check that "Vakiintuneisuus" column shows values (example: "Vakiintunut") instead of keys (example: "MX.invasiveEstablished")
+    - [ ] Apply filters "Kansallinen vieraslajiluettelo" and "Kasvit" and press "Lataa taulukko" and compare the downloaded Excel file to list results
 - [ ] Observation map
   - [ ] Test all filters
-  - [ ] Leave some of the filters on and press "List" and check the list modal
+  - [ ] Leave some of the filters on and press "Luettelo" and check the list modal
   - [ ] Click a circle on the map and check the observation modal and open the observation to viewer modal
 - [ ] Report observation
   - [ ] Search "supi" and click report and check that Luke mammal invasive alien species form opens
@@ -58,4 +58,4 @@ Before marking an item tested one should
 - [ ] Report control
   - [ ] Check link to laji.fi invasive species control form
 - [ ] Info pages
-  - [ ] Click "Frequently asked" and browse some info pages
+  - [ ] Click "Usein kysyttyä" and browse some info pages
